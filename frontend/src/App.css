@@ -1,0 +1,84 @@
+nav {
+    background-color: cornflowerblue;
+    padding: 12px 20px;
+    display: flex;
+    gap: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 6px 12px;
+    border-radius: 4px;
+}
+
+nav a:hover {
+    background-color: #3b82f6;
+}
+
+.patient-table
+{
+  width:90%;
+  margin: 50px 50px;
+  /*border-collapse:collapse;*/
+  box-shadow: 1px 2px 5px 5px rgb(151, 47, 96);
+  font-family: Arial, Helvetica, sans-serif;
+}
+.patient-table th,.patient-table td{
+  padding :10px 14px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+.patient-table th{
+  background-color: cornflowerblue;
+  color:#fff;
+  text-transform: uppercase;
+  font-size: 14px;
+}
+
+.patient-table tr:hover{
+  background-color: #f1f1f1;
+}
+
+
+fieldset {
+    width: 400px;
+    margin: 30px auto;
+    padding: 20px;
+    border: 2px solid #0077b6;
+    border-radius: 10px;
+    background-color: white;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+form label {
+    display: block;
+    margin: 10px 0 5px;
+    font-weight: bold;
+}
+
+form input, form select {
+    width: 100%;
+    padding: 8px 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+form button {
+    width: 100%;
+    padding: 10px;
+    background-color: #0077b6;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+form button:hover {
+    background-color: #023e8a;
+}
